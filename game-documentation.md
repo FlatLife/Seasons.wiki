@@ -12,6 +12,8 @@
 - Survival Elements (hunger, thirst, warmth, sleep?)
  - Character shows emotions to show what is getting low, showing rather than telling
 - Driftwood randomly washing on shore for fires (at least once per day)
+- Tree drops seeds, but in winter this does not happen.
+- Farms grow slower in winter
  
 <h1>Item List</h1>
 Food
@@ -20,13 +22,18 @@ Food
 
 Material/Resources
 - Driftwood
+- Sticks (drops from tree)
 - Seaweed
-- 
+- Rocks/Stones
+- Seeds (possible drop from birds and from the tree)
+
 
 Tools
 - Fishing Rod
 - Fishing Bait?
 - Traps 
+- Rake/Plow
+- Spear
 
 Craftables
 - Fire
@@ -34,8 +41,9 @@ Craftables
 - Fishing Rod
 - Breathing Apparatus
 - Flippers
+- Blankets/Clothing
 
 <h1>NPC/Enemies List</h1>
 - Fish (when swimming)
 - Birds
-- Creatures
+- Creatures (in caves)
