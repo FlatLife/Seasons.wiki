@@ -1,3 +1,6 @@
+<h1>SEASONS</h1>
+Seasons is a game where you play as a human trapped on a island in the middle of the sea which is exposed to the relentless effects of the changing seasons. Your only companion, the mystical tree that occupies the island is dying and needs your help. You must learn to survive through each season and craft items to keep you and the tree alive!
+
 <h1>Feature List</h1>
 - Cycling Seasons (Try for 4 Seasons, but at least 2) - Autumn and Spring as the 'safe' seasons.
  - Water freezing in winter
@@ -14,6 +17,7 @@
 - Driftwood randomly washing on shore for fires (at least once per day)
 - Tree drops seeds, but in winter this does not happen.
 - Farms grow slower in winter
+- When you complete a level and help the tree it blossoms different colors
 
 <h4>Seasons and Associated Caves</h4>
 Spring
@@ -96,3 +100,8 @@ Environmental
 - Branches/Leaves/Items Falling
 - Clouds
 - Seaweed
+
+NPC
+- Creatures moving
+- Birds Flying
+- Fish Swimming
