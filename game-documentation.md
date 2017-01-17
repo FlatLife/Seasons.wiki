@@ -54,12 +54,14 @@ Material/Resources
 - Seaweed
 - Rocks/Stones
 - Seeds (possible drop from birds and from the tree)
+- Ice
+
 
 Tools
 - Fishing Rod
 - Fishing Bait?
 - Traps 
-- Rake/Plow
+- Rake/Plow/Spade
 - Spear (possibly to throw at birds also?)
 
 Craftables
