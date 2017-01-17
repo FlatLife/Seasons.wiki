@@ -43,7 +43,7 @@ Tools
 - Fishing Bait?
 - Traps 
 - Rake/Plow
-- Spear
+- Spear (possibly to throw at birds also?)
 
 Craftables
 - Fire
