@@ -9,13 +9,34 @@
  - Journal for biggest catch etc
 - Adventuring (possible caves, dark areas of the ocean)
 - Room inside tree
-- Survival Elements (hunger, thirst, sleep?)
+- Survival Elements (hunger, thirst, warmth, sleep?)
  - Character shows emotions to show what is getting low, showing rather than telling
-
-<h1>Item List</h1>
+- Driftwood randomly washing on shore for fires (at least once per day)
+ 
+<h1>Item List</h1>0
 Food
 - Fish (different types)
+- Shellfish/Barnacles 
+
+Material/Resources
+- Driftwood
+- Seaweed
+- 
 
 Tools
 - Fishing Rod
 - Fishing Bait?
+- Traps 
+
+Craftables
+- Fire
+- Torch
+- Fishing Rod
+- Breathing Apparatus
+- Flippers
+
+<h1>NPC/Enemies List</h1>
+- Fish (when swimming)
+- Birds
+- Creatures
+- 
