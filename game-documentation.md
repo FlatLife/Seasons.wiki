@@ -1,8 +1,8 @@
 <h1>SEASONS</h1>
 Seasons is a game where you play as a character on a deserted island in the middle of the ocean with no other land in sight. You must survive the elements and prepare yourself for the cold winters and the hot summers ahead. Using the islands resources at your disposal you must make wise decisions on how to best spend your time as you might fall short of supplies. Challenge yourself against your friends to see how long you can last!
-
+<hr>
 With Seasons we will create a survival game with economy based elements to create a fun and enjoyable game that will be fluid for each player but also challenging. By having a goal of trying to last as long as you can while the Winters get colder and the Summers get hotter will add a high challenge for players to compete against their friends to have the longest days lasted. How the player decides to prepare themselves throughout the game will decide how much risks they may take and also how much they may learn as they progress. We will not make everything obvious to the player and trail and error will be a good way of letting the player learn the game for themselves, giving that sense of achievement when they learn how things work.
-
+<hr>
 <h1>Feature List</h1>
 - Cycling Seasons (Try for 4 Seasons, but at least 2) - Autumn and Spring as the 'safe' seasons.
  - Water freezing in winter
@@ -67,6 +67,7 @@ Craftables
 - Torch (can be used to help your crops grow at night)
 - Fishing Rod
 - Bucket 
+- Fridge/Ice box (needs ice from winter season)
 - Breathing Apparatus
 - Flippers
 - Blankets/Clothing
@@ -92,6 +93,13 @@ Farming
 - If fully grown plants are left for too long they can wither
 - Harvest/Remove Withered plants with rake/shovel/hoe
 - Healthy plants will place the item in inventory when harvested
+
+Swimming
+- Can create items that make you swim faster/longer (flippers, breathing apparatus)
+- Can harvest barnacles and shellfish off bottom of the ocean
+- Can spear fish in the water (spears treated as if they were ammo, need to create more when ran out)
+- Can fight 'boss' fish in the water (small chance of appearing, gives large food supply, perhaps special item)
+
 
 
 <h1>NPC/Enemies List</h1>
