@@ -12,7 +12,7 @@
 - Survival Elements (hunger, thirst, sleep?)
  - Character shows emotions to show what is getting low, showing rather than telling
 
-ITEM LIST
+<h1>Item List</h1>
 Food
 - Fish (different types)
 
