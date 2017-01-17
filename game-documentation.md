@@ -15,7 +15,7 @@
 - Tree drops seeds, but in winter this does not happen.
 - Farms grow slower in winter
 
-<h2>Seasons and Associated Caves</h2>
+<h4>Seasons and Associated Caves</h4>
 Spring
 - Starting season
 - Already open to the player to enter
@@ -75,3 +75,24 @@ Craftables
 - Fish (when swimming)
 - Birds
 - Creatures (in caves)
+
+<h1>Animations</h1>
+Player
+- Running
+- Jumping
+- Diving
+- Fishing
+- Climbing
+- Falling
+- Idel
+- Inspecting
+- Emotions
+
+Environmental
+- Waves Bobbing
+- Sun/Moon
+- Fish
+- Tree
+- Branches/Leaves/Items Falling
+- Clouds
+- Seaweed
