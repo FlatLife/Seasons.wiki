@@ -1,6 +1,8 @@
 <h1>SEASONS</h1>
 Seasons is a game where you play as a human trapped on a island in the middle of the sea which is exposed to the relentless effects of the changing seasons. Your only companion, the mystical tree that occupies the island is dying and needs your help. You must learn to survive through each season and craft items to keep you and the tree alive!
 
+The aim of the game is to complete the four levels that coincide to each theme of the seasons. Each season will allow the player to play the level and only the level that associates with that season. At the end of each level the player will be able to heal a part of the tree that occupies the island by mending its roots that go deep down into the caves. The player will have to craft and use items to get through the puzzles of the level and will need to take resources with them to survive. This will add elements of risk to the game as if they do not come prepared they may have a hard time throughout the level.
+
 <h1>Feature List</h1>
 - Cycling Seasons (Try for 4 Seasons, but at least 2) - Autumn and Spring as the 'safe' seasons.
  - Water freezing in winter
