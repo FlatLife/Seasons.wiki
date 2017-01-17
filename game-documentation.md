@@ -9,7 +9,10 @@
 - Gathering items (fishing, farming, looting)
  - Set traps for food
  - Journal for biggest catch etc
+ - Harvesting farm items also have a journal system that records the weight of the produce grown (small chance of getting 'giant' version of produce)
 - Room inside tree
+ - Crafting station inside
+ - Bed
 - Survival Elements (hunger, thirst, warmth, sleep?)
  - Character shows emotions to show what is getting low, showing rather than telling
 - Driftwood randomly washing on shore for fires (at least once per day)
