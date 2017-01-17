@@ -50,6 +50,12 @@ Winter
 Food
 - Fish (different types)
 - Shellfish/Barnacles 
+- Crops
+ - Carrots(?)
+ - Potatoes(?)
+ - Pineapple
+ - Strawberries
+- Bird Meat
 
 Material/Resources
 - Driftwood
