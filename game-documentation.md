@@ -14,6 +14,33 @@
 - Driftwood randomly washing on shore for fires (at least once per day)
 - Tree drops seeds, but in winter this does not happen.
 - Farms grow slower in winter
+
+<h2>Seasons and Associated Caves</h2>
+Spring
+- Starting season
+- Already open to the player to enter
+- Player can create fertilizer from fish bones to help grow vines/plants to progress the level
+- Vines can be grown to create ladders/bridges etc
+
+Summer
+- Darkness stops the player from being able to enter/navigate the cave
+- Fireflies come out in summer to help light the way through the cave
+- Torch required to light paths where fireflies are not present.
+- Possibly have journal found at the end of the spring cave that speaks about fireflies coming out in Summer?
+- *Need another crafted item & obstacle to make this level unique*
+
+Autumn
+- Gaps/Holes that prevent the player from progressing the level
+- Small willow trees underground that hang over gaps/holes which shed there leaves in the Autumn to create bridges to progress the level
+- *Need another crafted item & obstacle to make this level unique*
+
+Winter
+- Water needs to be frozen in order for the player to progress past the start of this cave.
+- Water freezes in Winter allowing player to cross paths but also blocks entrances
+- Torch is required to melt paths through the cave.
+- Crops grow slower in winter and fish are harder to catch
+- Hardest level of the game, players need to stock up supplies for this level to survive
+- Possibly create grappling hook/speak/boots to traverse slippery walls/slopes/areas
  
 <h1>Item List</h1>
 Food
@@ -42,6 +69,7 @@ Craftables
 - Breathing Apparatus
 - Flippers
 - Blankets/Clothing
+- Fertiliser
 
 <h1>NPC/Enemies List</h1>
 - Fish (when swimming)
