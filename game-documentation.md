@@ -1,4 +1,7 @@
 <h1>SEASONS</h1>
+Seasons is a game where you play as a character on a deserted island in the middle of the ocean with no other land in sight. You must survive the elements and prepare yourself for the cold winters and the hot summers ahead. Using the islands resources at your disposal you must make wise decisions on how to best spend your time as you might fall short of supplies. Challenge yourself against your friends to see how long you can last!
+
+With Seasons we will create a survival game with economy based elements to create a fun and enjoyable game that will be fluid for each player but also challenging. By having a goal of trying to last as long as you can while the Winters get colder and the Summers get hotter will add a high challenge for players to compete against their friends to have the longest days lasted. How the player decides to prepare themselves throughout the game will decide how much risks they may take and also how much they may learn as they progress. We will not make everything obvious to the player and trail and error will be a good way of letting the player learn the game for themselves, giving that sense of achievement when they learn how things work.
 
 <h1>Feature List</h1>
 - Cycling Seasons (Try for 4 Seasons, but at least 2) - Autumn and Spring as the 'safe' seasons.
@@ -6,7 +9,7 @@
  - Character needing water in Summer
 - Crafting items
  - Blueprints/Scrolls for unlocking recipes
-- Gathering items (fishing, farming, looting)
+- Gathering items (fishing, farming)
  - Set traps for food
  - Journal for biggest catch etc
  - Harvesting farm items also have a journal system that records the weight of the produce grown (small chance of getting 'giant' version of produce)
@@ -61,15 +64,19 @@ Tools
 
 Craftables
 - Fire
-- Torch
+- Torch (can be used to help your crops grow at night)
 - Fishing Rod
 - Breathing Apparatus
 - Flippers
 - Blankets/Clothing
 - Fertiliser
+- Oven (Pizza Oven style)
 
 <h1>NPC/Enemies List</h1>
-- Fish (when swimming)
+- Fish
+ - small generic fish
+ - larger fish
+ - big (boss) fish/sharks etc
 - Birds
 
 <h1>Animations</h1>
@@ -94,6 +101,5 @@ Environmental
 - Seaweed
 
 NPC
-- Creatures moving
 - Birds Flying
 - Fish Swimming
