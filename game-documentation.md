@@ -66,11 +66,33 @@ Craftables
 - Fire
 - Torch (can be used to help your crops grow at night)
 - Fishing Rod
+- Bucket 
 - Breathing Apparatus
 - Flippers
 - Blankets/Clothing
 - Fertiliser
 - Oven (Pizza Oven style)
+
+<h1>Detailing Mechanics</h1>
+Fishing
+- Fishing spots are already created at the start of the game
+- Have a button to press for casting a rod when near a fishing spot
+- Have a random number generator that will decide when the player has a fish on the line
+- Exclamation mark animation above players head when fish is on the line.
+- Press cast button to pull the fish in
+- Pulling the fish in will be one quick animation where the player flicks it onto land/into his bag
+- Fish placed in inventory after being caught
+
+Farming
+- Plots can be created anywhere on the island
+- Plots are created with the rake/shovel/hoe
+- Seeds can then be placed in plots
+- Seeds need to be watered by a bucket filled with water
+- Seeds will grow into plants over time (perhaps three stages of growth. seedling, half-grown, fully-grown?)
+- If fully grown plants are left for too long they can wither
+- Harvest/Remove Withered plants with rake/shovel/hoe
+- Healthy plants will place the item in inventory when harvested
+
 
 <h1>NPC/Enemies List</h1>
 - Fish
