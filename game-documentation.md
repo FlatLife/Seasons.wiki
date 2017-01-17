@@ -15,6 +15,7 @@
 - Driftwood randomly washing on shore for fires (at least once per day)
 - Tree drops seeds, but in winter this does not happen.
 - Farms grow slower in winter
+- Harder as the game goes along by creating shorter summers
 
 <h1>Item List</h1>
 Food
