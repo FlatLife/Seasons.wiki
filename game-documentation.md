@@ -85,6 +85,8 @@ Fishing
 - Press cast button to pull the fish in
 - Pulling the fish in will be one quick animation where the player flicks it onto land/into his bag
 - Fish placed in inventory after being caught
+- If fishing spots are fished too much then it will take more time to catch fish
+- Player can dive down into the water to see the level of the fish population (?)
 
 Farming
 - Plots can be created anywhere on the island
