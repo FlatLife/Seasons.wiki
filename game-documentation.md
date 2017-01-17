@@ -3,9 +3,9 @@ Feature List
         * Water freezing in winter
         * Character needing water in Summer
 - Crafting items
-- - Blueprints/Scrolls for unlocking recipes
+- - - Blueprints/Scrolls for unlocking recipes
 - Gathering items (fishing, farming, looting)
-- - Set traps for food
+- - - Set traps for food
 - - Journal for biggest catch etc
 - Adventuring (possible caves, dark areas of the ocean)
 - Room inside tree
