@@ -13,7 +13,7 @@
  - Character shows emotions to show what is getting low, showing rather than telling
 - Driftwood randomly washing on shore for fires (at least once per day)
  
-<h1>Item List</h1>0
+<h1>Item List</h1>
 Food
 - Fish (different types)
 - Shellfish/Barnacles 
