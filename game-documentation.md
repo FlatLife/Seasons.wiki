@@ -54,7 +54,7 @@ Material/Resources
 - Seaweed
 - Rocks/Stones
 - Seeds (possible drop from birds and from the tree)
-- Ice
+- Ice (created by leaving bucket of water out in winter)
 
 
 Tools
