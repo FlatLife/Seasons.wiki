@@ -20,6 +20,20 @@
 - Farms grow slower in winter
 - Harder as the game goes along by creating shorter summers
 
+<h1>Major Challenges Between Seasons</h1>
+Summer
+- Player gets dehydrated quicker
+- Birds and Fish are more plentiful
+- Crops grow faster
+- Crops wither faster
+
+Winter
+- Fish harder to catch
+- Birds more scarce
+- Nights are longer, days are shorter
+- Crops take longer to grow
+- Crops can get frostbite (?) 
+
 <h1>Item List</h1>
 Food
 - Fish (different types)
