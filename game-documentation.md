@@ -39,4 +39,3 @@ Craftables
 - Fish (when swimming)
 - Birds
 - Creatures
-- 
