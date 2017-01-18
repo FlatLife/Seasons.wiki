@@ -166,3 +166,30 @@ NPC
 - Birds Flying
 - Fish Swimming
 
+<h1>Goals</h1>
+- Make game interactive and enjoyable
+- Keep the game balanced
+- Multiple options for items/activities to utilize strategy
+- Maximize content, rather than spamming useless content
+
+<h1>Non Goals/Risks</h1>
+- Game enjoyment relies heavily on economy/balance, dedicate time towards that
+- Don't add pointless content that takes up lots of time
+
+<h1>Target Audience/Demographic</h1>
+- Anyone that enjoys survival and strategy games
+
+<h1>Characters</h1>
+- Main character
+- NPC's (Birds, fish)
+
+<h1>Story</h1>
+- Limited story, basically washes up on the shore and has to survive
+
+<h1>Aesthetic</h1>
+- Large part of the game, it is very important
+- Pseudo 3D
+
+<h1>Controls</h1>
+- WASD for movement, b for backpack, use/craft e(?) or space.
+- Mouse used for selecting items in backpack
