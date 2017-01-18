@@ -1,3 +1,9 @@
+<h1>Team Pink</h1>
+ - Shaye Mckay
+ - Gavin Trebilcock
+ - Max Newall
+ - Josh Lieshout
+
 <h1>SEASONS</h1>
 Seasons is a game where you play as a character on a deserted island in the middle of the ocean with no other land in sight. You must survive the elements and prepare yourself for the cold winters and the hot summers ahead. Using the islands resources at your disposal you must make wise decisions on how to best spend your time as you might fall short of supplies. Challenge yourself against your friends to see how long you can last!
 <hr>
