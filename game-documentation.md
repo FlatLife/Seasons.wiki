@@ -10,7 +10,7 @@ Seasons is a game where you play as a character on a deserted island in the midd
 With Seasons we will create a survival game with economy based elements to create a fun and enjoyable game that will be fluid for each player but also challenging. By having a goal of trying to last as long as you can while the Winters get colder and the Summers get hotter will add a high challenge for players to compete against their friends to have the longest days lasted. How the player decides to prepare themselves throughout the game will decide how much risks they may take and also how much they may learn as they progress. We will not make everything obvious to the player and trail and error will be a good way of letting the player learn the game for themselves, giving that sense of achievement when they learn how things work.
 <hr>
 <h1>Feature List</h1>
-- Interactive tasks (minigames)
+- Interactive tasks (minigames for fishing, cooking, making fire)
 - Cycling Seasons (Try for 4 Seasons, but at least 2) - Autumn and Spring as the 'safe' seasons.
  - Water freezing in winter
  - Character needing water in Summer
