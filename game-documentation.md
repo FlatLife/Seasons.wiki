@@ -66,6 +66,7 @@ Tools
 - Spear (possibly to throw at birds also?)
 
 Craftables
+- Fresh Water (needs to be boiled which takes time, or uses item that uses the sun *only works in summer* that purifies water)
 - Fire
 - Torch (can be used to help your crops grow at night)
 - Fishing Rod
@@ -76,6 +77,7 @@ Craftables
 - Blankets/Clothing
 - Fertiliser
 - Oven (Pizza Oven style)
+- Barrels/Tanks for Water
 
 <h1>Detailing Mechanics</h1>
 Fishing
