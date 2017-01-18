@@ -5,10 +5,15 @@
  - Josh Lieshout
 
 <h1>SEASONS</h1>
-Seasons is a game where you play as a character on a deserted island in the middle of the ocean with no other land in sight. You must survive the elements and prepare yourself for the cold winters and the hot summers ahead. Using the islands resources at your disposal you must make wise decisions on how to best spend your time as you might fall short of supplies. Challenge yourself against your friends to see how long you can last!
+Seasons is a game where you play as a character on a deserted island in the middle of the ocean with no other land in sight. You must survive the elements and prepare yourself for the cold winters and the hot summers ahead. Using the islands resources at your disposal you must make wise decisions on how to best spend your time as you might fall short of resources and supplies. Challenge yourself against your friends to see how long you can last!
 <hr>
 With Seasons we will create a survival game with economy based elements to create a fun and enjoyable game that will be fluid for each player but also challenging. By having a goal of trying to last as long as you can while the Winters get colder and the Summers get hotter will add a high challenge for players to compete against their friends to have the longest days lasted. How the player decides to prepare themselves throughout the game will decide how much risks they may take and also how much they may learn as they progress. We will not make everything obvious to the player and trail and error will be a good way of letting the player learn the game for themselves, giving that sense of achievement when they learn how things work.
 <hr>
+The main interactions that the player will have with the game is collecting resources and using them in the game. Collecting resources through methods of fishing off the island, farming produce, and hunting and gathering will be fun and have a small amount of skill involved. Having small mechanics while doing these actions will make the interactions less streamlined and more in depth keeping the player entertained and not waiting around for the computer to just do the task for the player. The player will then need to use the resources that they have acquired wisely in order to beat the games main mechanic, surviving the conditions on the island. Harsh environments will be handed to the player through the changing seasons, Winter being the hardest season and Summer being a bit easier, however both will have there challenges. The player will need to cook food and purify and store water, this keeping the player fed and hydrated. The interactions to do these things will also not be as simple as clicking a button and waiting for the computer to do it for you. It will take a little skill and notion to make sure you are using the resources properly and not wasting them by ruining them. Examples of this being that your food can burn and your crops can wither. 
+<hr>
+
+
+
 <h1>Feature List</h1>
 - Interactive tasks (minigames for fishing, cooking, making fire)
 - Cycling Seasons (Try for 4 Seasons, but at least 2) - Autumn and Spring as the 'safe' seasons.
