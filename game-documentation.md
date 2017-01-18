@@ -19,8 +19,7 @@ With Seasons we will create a survival game with economy based elements to creat
  - Set traps for food
  - Journal for biggest catch etc
  - Harvesting farm items also have a journal system that records the weight of the produce grown (small chance of getting 'giant' version of produce)
-- Room inside tree
- - Crafting station inside
+ - Crafting station
  - Bed
 - Survival Elements (hunger, thirst, warmth, sleep?)
  - Character shows emotions to show what is getting low, showing rather than telling
@@ -146,3 +145,4 @@ Environmental
 NPC
 - Birds Flying
 - Fish Swimming
+
