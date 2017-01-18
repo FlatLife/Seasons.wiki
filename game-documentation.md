@@ -9,7 +9,7 @@ Seasons is a game where you play as a character on a deserted island in the midd
 <hr>
 With Seasons we will create a survival game with economy based elements to create a fun and enjoyable game that will be fluid for each player but also challenging. By having a goal of trying to last as long as you can while the Winters get colder and the Summers get hotter will add a high challenge for players to compete against their friends to have the longest days lasted. How the player decides to prepare themselves throughout the game will decide how much risks they may take and also how much they may learn as they progress. We will not make everything obvious to the player and trail and error will be a good way of letting the player learn the game for themselves, giving that sense of achievement when they learn how things work.
 <hr>
-The main interactions that the player will have with the game is collecting resources and using them in the game. Collecting resources through methods of fishing off the island, farming produce, and hunting and gathering will be fun and have a small amount of skill involved. Having small mechanics while doing these actions will make the interactions less streamlined and more in depth keeping the player entertained and not waiting around for the computer to just do the task for the player. The player will then need to use the resources that they have acquired wisely in order to beat the games main mechanic, surviving the conditions on the island. Harsh environments will be handed to the player through the changing seasons, Winter being the hardest season and Summer being a bit easier, however both will have there challenges. The player will need to cook food and purify and store water, this keeping the player fed and hydrated. The interactions to do these things will also not be as simple as clicking a button and waiting for the computer to do it for you. It will take a little skill and notion to make sure you are using the resources properly and not wasting them by ruining them. Examples of this being that your food can burn and your crops can wither. 
+The main interactions that the player will have with the game is collecting resources and using them to their advantage in the game. Collecting resources through methods of fishing off the island, farming produce, and hunting and gathering will be fun and have a small amount of skill involved. Having small mechanics while doing these actions will make the interactions less streamlined and more in depth keeping the player entertained and not waiting around for the computer to just do the task for the player. The player will then need to use the resources that they have acquired wisely in order to beat the games main mechanic, surviving the conditions on the island. Harsh environments will be handed to the player through the changing seasons, Winter being the hardest season and Summer being easier, however both will have there challenges. The player will need to cook food and also purify and store water, this keeping the player fed and hydrated. The interactions to do these things will also not be as simple as clicking a button and waiting for the computer to do it for you. It will take a little skill and notion to make sure you are using the resources properly and not wasting them by ruining them. Examples of this being that your food can burn and your crops can wither. 
 <hr>
 
 
@@ -52,7 +52,7 @@ Winter
 - Player can get too cold if too far away from a heat source
 
 <h1>Item List</h1>
-Food
+Food/Consumables
 - Fish (different types)
 - Shellfish/Barnacles 
 - Crops
@@ -61,6 +61,7 @@ Food
  - Pineapple
  - Strawberries
 - Bird Meat
+- Water
 
 Material/Resources
 - Driftwood
@@ -69,6 +70,7 @@ Material/Resources
 - Rocks/Stones
 - Seeds (possible drop from birds and from the tree)
 - Ice (created by leaving bucket of water out in winter)
+- Sea Water
 
 
 Tools
@@ -77,6 +79,7 @@ Tools
 - Traps 
 - Rake/Plow/Spade
 - Spear (possibly to throw at birds also?)
+- When player receives a 'hint/blueprint' they get a bottle drop which they can use to store a small amount of water and drink from (?)
 
 Craftables
 - Fresh Water (needs to be boiled which takes time, or uses item that uses the sun *only works in summer* that purifies water)
@@ -137,6 +140,13 @@ Cooking
 - When food is cooking, it will be indicated on the screen(?), so have to keep an eye on it so it doesn't burn
 - Set times for cook/burn for each item of food
 - Possibly cook multiple at once
+
+Water Purifying
+- Use bucket when on the edge of the island or standing in water to collect water into the bucket
+- Player will need to craft a purifier, this will take time (recipe to be decided, using some power of sunlight to evaporate the water from the salt)
+- Purifier will take a lot longer in Winter due to less sunlight
+- Once water is purified the player can collect the drinking water with an empty bucket
+- The player can craft a water tank to store the purified water inside for later use
 
 
 <h1>NPC/Enemies List</h1>
