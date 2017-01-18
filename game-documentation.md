@@ -36,6 +36,7 @@ Winter
 - Nights are longer, days are shorter
 - Crops take longer to grow
 - Crops can get frostbite (?) 
+- Player can get too cold if too far away from a heat source
 
 <h1>Item List</h1>
 Food
