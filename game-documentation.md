@@ -115,6 +115,23 @@ Swimming
 - Can spear fish in the water (spears treated as if they were ammo, need to create more when ran out)
 - Can fight 'boss' fish in the water (small chance of appearing, gives large food supply, perhaps special item)
 
+Hunting
+- Underwater
+ - Hunt fish with spears
+ - Spears can hit or miss
+ - Spears degrade as you use them (hit or miss)
+ - When a spear degrades, some of the spears ingredients can be retrieved (stick or something like that)
+
+- Ground
+ - Similar to underwater, throw spears at Birds
+ - Can hit, miss, degrade
+
+Cooking
+- Interact with the fire to start fire (something like spam space bar?)
+- Can cook/burn food if cooked too long
+- When food is cooking, it will be indicated on the screen(?), so have to keep an eye on it so it doesn't burn
+- Set times for cook/burn for each item of food
+- Possibly cook multiple at once
 
 
 <h1>NPC/Enemies List</h1>
