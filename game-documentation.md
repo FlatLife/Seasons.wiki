@@ -27,6 +27,7 @@ With Seasons we will create a survival game with economy based elements to creat
 - Tree drops seeds, but in winter this does not happen.
 - Farms grow slower in winter
 - Harder as the game goes along by creating shorter summers
+- Leaderboard at end of game to show how well you did against other people
 
 <h1>Major Challenges Between Seasons</h1>
 Summer
