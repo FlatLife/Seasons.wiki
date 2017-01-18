@@ -28,6 +28,7 @@ With Seasons we will create a survival game with economy based elements to creat
 - Farms grow slower in winter
 - Harder as the game goes along by creating shorter summers
 - Leaderboard at end of game to show how well you did against other people
+- Player has an inventory to store resources they have collected (10 slots?)
 
 <h1>Major Challenges Between Seasons</h1>
 Summer
