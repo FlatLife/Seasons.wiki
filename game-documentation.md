@@ -179,7 +179,7 @@ Environmental
 - Clouds
 - Seaweed
 
-NPCs
+NPC
 - Birds Flying
 - Fish Swimming
 
