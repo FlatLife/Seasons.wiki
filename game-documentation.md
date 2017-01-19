@@ -1,4 +1,3 @@
-![SeasonsSketch_TeamPink](/uploads/97b876ee362b12b34936aadd69ffcd71/SeasonsSketch_TeamPink.jpg)
 <h1>Team Pink</h1>
  - Shaye Mckay
  - Gavin Trebilcock
@@ -211,3 +210,5 @@ NPC
 <h1>Controls</h1>
 - WASD for movement, b for backpack, use/craft e(?) or space.
 - Mouse used for selecting items in backpack
+
+![SeasonsSketch_TeamPink](/uploads/97b876ee362b12b34936aadd69ffcd71/SeasonsSketch_TeamPink.jpg)
