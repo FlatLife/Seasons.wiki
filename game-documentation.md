@@ -1,3 +1,6 @@
+<h1>Overview</h1>
+This documentation is going to be fluid and ever changing. Most ideas will hopefully make it into the final game but depending on time things may be cut from the final game. Ideas marked with (?) are to show that these may be cut first or if we have extra time these may be implemented. This will be decided more into the prototyping phase of our build. Actual variables for features such as speed and time in our code for our mechanics will be decided in our balancing phase as these are things that will require play testing.
+
 <h1>Team Pink</h1>
  - Shaye Mckay
  - Gavin Trebilcock
@@ -17,18 +20,18 @@ As you reap the resources and rewards of the island it may react to how you go a
 
 
 <h1>Feature List</h1>
-- Interactive tasks (minigames for fishing, cooking, making fire)
-- Cycling Seasons (Try for 4 Seasons, but at least 2) - Autumn and Spring as the 'safe' seasons.
- - Water freezing in winter
+- Interactive tasks (mini game like interaction for fishing, cooking, making fire)
+- Cycling Seasons (Summer, Winter)
+ - Water colder in Winter (warmth meter)
  - Character needing water in Summer
 - Crafting items
- - Blueprints/Scrolls for unlocking recipes
+ - Blueprints/Scrolls that wash up on shore to guide the player
 - Gathering items (fishing, farming)
  - Set traps for food
- - Journal for biggest catch etc
+ - Journal for biggest catch etc (may be cut if not enough time)
  - Harvesting farm items also have a journal system that records the weight of the produce grown (small chance of getting 'giant' version of produce)
  - Crafting station
- - Bed
+ - Bed (?)
 - Survival Elements (hunger, thirst, warmth, sleep?)
  - Character shows emotions to show what is getting low, showing rather than telling
 - Driftwood randomly washing on shore for fires (at least once per day)
