@@ -184,7 +184,6 @@ NPCs
 - Keep the game balanced
 - Multiple options for items/activities to utilize strategy
 - Maximize content, rather than spamming useless content
--
 
 <h1>Non Goals/Risks</h1>
 - Game enjoyment relies heavily on economy/balance, dedicate time towards that
