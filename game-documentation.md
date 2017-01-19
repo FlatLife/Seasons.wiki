@@ -210,8 +210,11 @@ NPCs
 - 2.5D Perspective
 
 <h1>Controls</h1>
-- WASD for movement, b for backpack, use/craft e(?) or space.
-- Mouse used for selecting items in backpack
+- WASD for movement, B for backpack, use/craft E(?) or Space.
+- Mouse used for selecting items in backpack/crafting
 
-<h1>Concept Drawings</h1>
+<h1>Concept Drawings/Art</h1>
 ![SeasonsSketch_TeamPink](/uploads/97b876ee362b12b34936aadd69ffcd71/SeasonsSketch_TeamPink.jpg)
+![Art_Style_Concept](/uploads/bb7bb1521c536e5106a58def0a2f2b15/concept.png)
+![Beach_Concept](/uploads/6b7dc5cf8b7fa207ccdf2484271e7892/beach2.png)
+![Player_Art_Concept](/uploads/e4992d2a100a5227ca2f4f9f6a68fb9f/player.png)
