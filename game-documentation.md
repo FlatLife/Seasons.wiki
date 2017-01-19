@@ -2,10 +2,10 @@
 This documentation is going to be fluid and ever changing. Most ideas will hopefully make it into the final game but depending on time things may be cut from the final game. Ideas marked with (?) are to show that these may be cut first or if we have extra time these may be implemented. This will be decided more into the prototyping phase of our build. Actual variables for features such as speed and time in our code for our mechanics will be decided in our balancing phase as these are things that will require play testing.
 
 <h1>Team Pink</h1>
- - Shaye Mckay
- - Gavin Trebilcock
- - Max Newall
- - Josh Lieshout
+ - Shaye Mckay - Programmer
+ - Gavin Trebilcock - Programmer, Animator
+ - Max Newall - Programmer
+ - Josh Lieshout - Programmer, Artist
 
 <h1>SEASONS</h1>
 Seasons is a game where you play as a character on a deserted island in the middle of the ocean with no other land in sight. You must survive the elements and prepare yourself for the cold winters and the hot summers ahead. Using the island's resources at your disposal you must make wise decisions on how to best spend your time, as you might fall short of resources and supplies to stay alive. Challenge yourself against your friends to see how long you can last!
@@ -17,7 +17,8 @@ The main interaction that the player will have is collecting resources and using
 As you reap the resources and rewards of the island it may react to how you go about doing this. If you fish too much at a time the stocks of fish will take longer to replenish. Similar with birds, this will also affect their populations. Fish populations caught while fishing on land will also affect the amount of fish able to be hunted when swimming underwater to emphasize the risk of over fishing the populations. (?)
 <hr>
 
-
+<h1>What makes this game fun/unique</h1>
+In Seasons the fun element comes from how the player chooses to play out their game. How they decide to manage their time and strategize to stay alive for as long as possible on this island will keep the player invested in the game. Adding more skill to our mini-games will keep the player interacting with the game and not dozing off. Having a high score will create a competitive element. 
 
 <h1>Feature List</h1>
 - Interactive tasks (mini game like interaction for fishing, cooking, making fire, etc)
@@ -183,6 +184,7 @@ NPCs
 - Keep the game balanced
 - Multiple options for items/activities to utilize strategy
 - Maximize content, rather than spamming useless content
+-
 
 <h1>Non Goals/Risks</h1>
 - Game enjoyment relies heavily on economy/balance, dedicate time towards that
