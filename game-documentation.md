@@ -179,7 +179,7 @@ Environmental
 - Clouds
 - Seaweed
 
-NPC
+NPCs
 - Birds Flying
 - Fish Swimming
 
@@ -195,6 +195,7 @@ NPC
 
 <h1>Target Audience/Demographic</h1>
 - Anyone that enjoys survival and strategy games
+- Young to Old
 
 <h1>Characters</h1>
 - Main character
@@ -202,9 +203,12 @@ NPC
 
 <h1>Story</h1>
 - Limited story, basically washes up on the shore and has to survive
+- Receives messages in bottles that wash up on shore each day to explain how to survive (tutorial aspects)
 
 <h1>Aesthetic</h1>
 - Large part of the game, it is very important
+- Having a nice and clean art style
+- Obvious animations to give the player lots of visual feedback
 - Pseudo 3D
 
 <h1>Controls</h1>
