@@ -11,6 +11,8 @@ With Seasons we will create a survival game with economy based elements to creat
 <hr>
 The main interactions that the player will have with the game is collecting resources and using them to their advantage in the game. Collecting resources through methods of fishing off the island, farming produce, and hunting and gathering will be fun and have a small amount of skill involved. Having small mechanics while doing these actions will make the interactions less streamlined and more in depth keeping the player entertained and not waiting around for the computer to just do the task for the player. The player will then need to use the resources that they have acquired wisely in order to beat the games main mechanic, surviving the conditions on the island. Harsh environments will be handed to the player through the changing seasons, Winter being the hardest season and Summer being easier, however both will have there challenges. The player will need to cook food and also purify and store water, this keeping the player fed and hydrated. The interactions to do these things will also not be as simple as clicking a button and waiting for the computer to do it for you. It will take a little skill and notion to make sure you are using the resources properly and not wasting them by ruining them. Examples of this being that your food can burn and your crops can wither. 
 <hr>
+As you reap the resources and rewards of the island it may react to how you go about doing this. If you fish too much food at a time the stocks of fish will take longer to replenish. Similar with birds this will also effect their populations.
+<hr>
 
 
 
