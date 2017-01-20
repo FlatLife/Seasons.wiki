@@ -179,6 +179,21 @@ NPCs
 - Flying birds
 - Swimming fish
 
+<h1>Tech Overview</h1>
+- Singular scene to keep the game state
+- No levels
+- Keep animations simple and fluid to give the world life
+- Island is a single sprite
+- Fish swim away from the player
+- No loading/saving states, but there is a pause option
+
+<h1>Content Overview</h1>
+- Single sprite for character
+- Sprites for every item, and for the item when it is in a backpack (and highlighted in a backpack)
+- Main menu, Pause menu, Game over screen, High scores screen, Health/Hunger/Warmth/Thirst meters
+- Music for each season
+- SoundFX for player activities, waves crashing, birds whistling
+
 <h1>Goals</h1>
 - Make game interactive and enjoyable
 - Keep the game balanced
@@ -212,6 +227,36 @@ NPCs
 <h1>Controls</h1>
 - WASD for movement, B for backpack, use/craft E(?) or Space.
 - Mouse used for selecting items in backpack/crafting
+
+<h1>Planning</h1>
+- How we are going to tackle this project in less than 4 weeks
+ - Coffee
+ - Cutting out content
+ - Putting in a lot of hours collectively
+
+- Who is being tasked with what
+ - Music outsourced, but NOT relied on. Gavin can cover the music aspect if needed.
+ - Art/Animation is being completed by Josh and Gavin. Not focused on heavily until later.
+ - Specific elements are being prototyped by each of us.
+ - Things being prototyped currently are the Player movement, Player interaction, Inventory/Crafting, Fishing, Water/Swimming
+
+- Schedule
+ - By the end of this week (22/1/2017), would like to have finished:
+  - Inventory prototype, Fishing prototype, Water/Swimming prototype, Player movement prototype
+ - By the end of the 2nd week (29/1/2017), would like to have finished:
+  - All prototyping that hasn't been completed (stuff listed above + Farming, Crafting, Cooking)
+  - Merging prototypes together to get a semi-functioning game
+ - By the end of the 3rd week (5/2/2017), would like to have finished/started:
+  - Animations, sound, music, art
+  - Implement items/features listed above that are followed with a (?) if time allows
+  - Have a functioning game
+ - By the end of the 4th week (12/2/2017), would like to have finished:
+  - High scores, menus
+  - Balancing
+  - Fully-functioning, just bug fixing
+
+
+ 
 
 <h1>Concept Drawings/Art</h1>
 ![SeasonsSketch_TeamPink](/uploads/97b876ee362b12b34936aadd69ffcd71/SeasonsSketch_TeamPink.jpg)
