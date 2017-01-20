@@ -240,20 +240,20 @@ NPCs
  - Specific elements are being prototyped by each of us.
  - Things being prototyped currently are the Player movement, Player interaction, Inventory/Crafting, Fishing, Water/Swimming
 
-- Schedule
- - By the end of this week (22/1/2017), would like to have finished:
-  - Inventory prototype, Fishing prototype, Water/Swimming prototype, Player movement prototype
- - By the end of the 2nd week (29/1/2017), would like to have finished:
-  - All prototyping that hasn't been completed (stuff listed above + Farming, Crafting, Cooking)
-  - Merging prototypes together to get a semi-functioning game
- - By the end of the 3rd week (5/2/2017), would like to have finished/started:
-  - Animations, sound, music, art
-  - Implement items/features listed above that are followed with a (?) if time allows
-  - Have a functioning game
- - By the end of the 4th week (12/2/2017), would like to have finished:
-  - High scores, menus
-  - Balancing
-  - Fully-functioning, just bug fixing
+<h2>Schedule</h2>
+- By the end of this week (22/1/2017), would like to have finished:
+ - Inventory prototype, Fishing prototype, Water/Swimming prototype, Player movement prototype
+- By the end of the 2nd week (29/1/2017), would like to have finished:
+ - All prototyping that hasn't been completed (stuff listed above + Farming, Crafting, Cooking)
+ - Merging prototypes together to get a semi-functioning game
+- By the end of the 3rd week (5/2/2017), would like to have finished/started:
+ - Animations, sound, music, art
+ - Implement items/features listed above that are followed with a (?) if time allows
+ - Have a functioning game
+- By the end of the 4th week (12/2/2017), would like to have finished:
+ - High scores, menus
+ - Balancing
+ - Fully-functioning, just bug fixing
 
 
  
