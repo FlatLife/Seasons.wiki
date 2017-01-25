@@ -2,3 +2,4 @@
  - [Game Documentation](game documentation)
 <h2>Prototypes<h2>
  - [Inventory Prototype](inventory-prototype)
+ - [Cooking Prototype](cooking-prototype)
