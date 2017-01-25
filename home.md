@@ -1,2 +1,4 @@
 <h1>Contents</h1>
  - [Game Documentation](game documentation)
+<h2>Prototypes<h2>
+ - Inventory Prototype
