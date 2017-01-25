@@ -1,8 +1,7 @@
 <h1>Inventory Prototype</h1>
 
-The Inventory Prototype is a core mechanic of Seasons, as almost every other prototype/mechanic uses it in one way or another. The Inventory prototype has multiple functions that were implemented. 
+The Inventory Prototype is a core mechanic of Seasons, as almost every other prototype/mechanic uses it in one way or another. The Inventory prototype has multiple functions that were implemented. It is used to store all the items the player gathers, and to help with other mechanics like crafting, destroying and cooking items.
 
- <h2>Slots</h2>
  - The inventory has slots, which are buttons that can have items added to them.
  - A slot with an item added to it has a stack, and the item has a type (using an enum). The reason for having a stack is so that if the item can stack, we can push multiple items onto that stack.
  - Slots can either be moved, used, or stacked.
