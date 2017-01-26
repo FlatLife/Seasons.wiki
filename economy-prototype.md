@@ -11,7 +11,7 @@ This prototype was done on paper because to have a running prototype of this wor
 - The player will spend 1 minute walking around, setting things up and crafting items
 
 <h3>Hypothetically</h3>
-<h6>First Day</h6>
+<h4>First Day</h4>
 HUNGER
 - On the first day lets say that they spend half their time fishing and then cooks & fishes the other half
  - Throughout the day they will have acquired 16 fish
@@ -23,7 +23,7 @@ THIRST
 - Throughout the day they will have acquired 12 consumptions of water
 - Drinking 10 of those during the day they will have 2 left
 
-<h6>Second Day</h6>
+<h4>Second Day</h4>
 HUNGER
 - This day they will cook the 4 raw fish they have left and fish for the first half of the day and then fish and cook constantly the second half
  - Fish 16 fish
@@ -34,7 +34,7 @@ THIRST
 - Throughout the day they manage to purify another 12 consumptions of water
 - Drinking 10 that day will leave them with 2 + 2(yesterday)
 
-<h6>Third Day</h6>
+<h4>Third Day</h4>
 HUNGER
 - Same as the second day, 4 raw fish cooked in the first half giving them 10 cooked fish by the middle of the day
  - Fish 16 fish 
