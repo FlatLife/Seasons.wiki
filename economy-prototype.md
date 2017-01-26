@@ -12,11 +12,11 @@ This prototype was done on paper because to have a running prototype of this wor
 
 <h3>Hypothetically</h3>
 <h6>First Day</h6>
-- On the first day lets say that they spend half their time fishing and then cooks & fishes the other half
 HUNGER
+- On the first day lets say that they spend half their time fishing and then cooks & fishes the other half
  - Throughout the day they will have acquired 16 fish
  - They would have been able to cook 12 of those fish, and eaten 10 by the end of the day
 THIRST
- - Throughout the day they will have acquired 12 consumptions of water
- - Drinking 10 of those during the day they will have 2 left
+- Throughout the day they will have acquired 12 consumptions of water
+- Drinking 10 of those during the day they will have 2 left
 
