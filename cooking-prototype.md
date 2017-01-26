@@ -6,3 +6,5 @@ Gavin and Josh worked on the majority of the prototype with help from Max doing 
 
 <h3>How long it took and what worked/problems faced</h3>
 For us to get our main idea of how the mechanic would work only took about half of the prototyping week. However to get it running smoothly and a bit more user friendly took the other half of the week. Our initial idea was to have no UI and to have the fire interacted by using our selected key for interaction with all elements in the game. However it became apparent that this wouldn't be a good idea due to having to implement a equipping feature for the player to equip food items that they could place on the fire. It was clear that it would be a lot easier and more functional to have a cooking UI that would allow players to place items on the fire from their inventory/backpack.
+
+<h3>Results</h3>
