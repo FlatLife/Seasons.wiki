@@ -11,6 +11,7 @@ The Inventory Prototype is a core mechanic of Seasons, as almost every other pro
   - Used: An item can be used by right-clicking the item.
   - Stacking: If 2 items are stackable, the player can select the item in the inventory, and drop it on the other item of the same type, creating a stack of the item.
  - Currently to toggle the backpack UI, the B key needs to be pressed.
+
 <h2>Who worked on it</h2>
 The inventory prototype was developed by Max, and Josh helped with moving the items creating a stack.
 <h2>How long the prototype took to create</h2>
