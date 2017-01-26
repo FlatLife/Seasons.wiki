@@ -4,3 +4,4 @@
  - [Inventory Prototype](inventory-prototype)
  - [Cooking Prototype](cooking-prototype)
  - [Movement Prototype](movement-prototype)
+ - [Fishing Prototype](fishing-prototype)
