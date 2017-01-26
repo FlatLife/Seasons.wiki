@@ -5,3 +5,4 @@
  - [Cooking Prototype](cooking-prototype)
  - [Movement Prototype](movement-prototype)
  - [Fishing Prototype](fishing-prototype)
+ - [Economy Prototype](economy-prototype)
