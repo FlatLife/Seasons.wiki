@@ -8,13 +8,13 @@ How long did this prototype take?
 
 What new questions arose from this prototype? 
 - Questions related to more specifics regrading values that would be assigned to features in the game. But nothing is set in stone due to this being finalized in the balancing stage of our game.
- 
+ <hr>
 This prototype was done on paper because to have a running prototype of this working would have to have all other prototypes running to get it to work. We have done rough estimations for what we expect to happen but will be fine tuned when it comes to the balancing stage of our project's build. This is somewhat of a theory layout of what we expect to happen in the first few days played in our game. We want the player to have two states in the game, imperfect and perfect.
 
-<h1>Imperfect</h1>
+<h1>Imperfect Player State</h1>
 This is the state that the player will start off with. With no food to start cooking in the day and no cooked food or water to consume. In this state the player will aim to be improving themselves throughout the game to reach a more 'perfect' state. As they collect resources the player will improve the amount of food and water that they have available to consume to fill their hunger and thirst bars after each consecutive day. They will of course have to eat and drink while these days go by but the amount of food and water they have left over at the end of the day will increase as they go along. After 5 days we will aim to have the player in a perfect, if not near perfect state of playing. This is when winter will start.
 
-<h1>Perfect</h1>
+<h1>Perfect Player State</h1>
 When the player has large enough levels of food and water to last them the whole day without bringing their stocks to zero, this is when they will have reach a perfect state. 
 
 <h1>The Theory</h1>
