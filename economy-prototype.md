@@ -1,4 +1,4 @@
-This prototype was done on paper because to have a running prototype of this working would have to have all other prototypes running to get it to work. We have done rough estimations for what we expect to happen but will be fine tuned when it comes to the balancing stage of our project's build.
+This prototype was done on paper because to have a running prototype of this working would have to have all other prototypes running to get it to work. We have done rough estimations for what we expect to happen but will be fine tuned when it comes to the balancing stage of our project's build. This is somewhat of a theory
 
 <h3>Constants</h3>
 - A day is 5 minutes long
