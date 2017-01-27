@@ -1,8 +1,11 @@
 <h1>Economy Prototype</h1>
 <h2>Details</h2>
-Who worked on this prototype - Gavin Trebilcock
-How long did this prototype take - Majority of the week when time was available
-What new questions arose from this prototype - Questions related to more specifics regrading values that would be assigned to features in the game. But <t><t><t>nothing is set in stone due to this being finalized in the balancing stage of our game.
+Who worked on this prototype? 
+- Gavin Trebilcock
+How long did this prototype take? 
+- Majority of the week when time was available
+What new questions arose from this prototype? 
+- Questions related to more specifics regrading values that would be assigned to features in the game. But nothing is set in stone due to this being finalized in the balancing stage of our game.
  
 This prototype was done on paper because to have a running prototype of this working would have to have all other prototypes running to get it to work. We have done rough estimations for what we expect to happen but will be fine tuned when it comes to the balancing stage of our project's build. This is somewhat of a theory layout of what we expect to happen in the first few days played in our game. We want the player to have two states in the game, imperfect and perfect.
 
