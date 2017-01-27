@@ -104,7 +104,7 @@ So by end of the fifth day they will have acquired...
 - 10 Consumption's of Water
 - During this time will have also crafted blankets/clothing to keep them warm
 The player is now pretty well at a 'perfect' state
-
+<hr>
 If they do not catch any more fish or harvest anymore crops they will be able to last for 5 days, assuming they will still purify water in the day. They will still be able to catch fish but it will take a lot longer. After those 5 days it will be summer again, however they will have no eatable food left (if they did not harvest/catch anything) and will be back to an 'imperfect' state.
-
+<hr>
 Like I said at the start of this document, we want the player to start of with nothing, work their way up to being comfortable and then have the harshness of winter put them back to square one again creating this every changing level of risk and fun. 
