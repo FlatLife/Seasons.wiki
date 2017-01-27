@@ -2,6 +2,6 @@
 <h2>What are we trying to achieve?</h2>
 With this prototype we wanted to see how 2.5D could be handled in a 2D system. We needed to simulate depth to create an island layout that the player could move around in and interact with objects.
 <h2>Who worked on the prototype?</h2>
-Josh worked was the person to work on this prototype.
+Josh was the person to work on this prototype.
 <h2>How long did the prototype take and problems were faced?</h2>
 The prototype was made in roughly a couple of hours. We had to face the issue of how movement was going to be performed in the physics system. We could use translation, adding forces or setting velocities. We chose to set velocities so that the player would have tighter control over the character, and adding forces felt too slippery and translation could lead to collision errors. Another issue was how to simulate ramps in the 2.5D environment for the beach. To solve this issue we created an area on the beach that would affect the velocities for moving up and down. The last issue faced was how we were going to simulate depth so you could move around objects convincingly. To solve this we used a script to adjust the player's Z coordinate with their Y coordinate, allowing them to be behind or in front of objects.
