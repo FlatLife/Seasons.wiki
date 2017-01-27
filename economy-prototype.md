@@ -1,3 +1,4 @@
+<h1>Economy Prototype</h1>
 This prototype was done on paper because to have a running prototype of this working would have to have all other prototypes running to get it to work. We have done rough estimations for what we expect to happen but will be fine tuned when it comes to the balancing stage of our project's build. This is somewhat of a theory layout of what we expect to happen in the first few days played in our game. We want the player to have two states in the game, imperfect and perfect.
 
 <h1>Imperfect</h1>
@@ -6,6 +7,7 @@ This is the state that the player will start off with. With no food to start coo
 <h1>Perfect</h1>
 When the player has large enough levels of food and water to last them the whole day without bringing their stocks to zero, this is when they will have reach a perfect state. 
 
+<h1>The Theory</h1>
 <h3>Constants</h3>
 - A day is 5 minutes long
 - Each day is worth 10 points of hunger and 10 points of thirst(minus 1 every 30 seconds)
@@ -18,7 +20,7 @@ When the player has large enough levels of food and water to last them the whole
 - The player eats/drinks whenever they can
 - The player will spend 1 minute walking around, setting things up and crafting items
 
-<h3>Hypothetically</h3>
+<h1>Hypothetically</h1>
 <h4>First Day</h4>
 HUNGER
 - On the first day lets say that they spend half their time fishing and then cooks & fishes the other half
