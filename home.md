@@ -2,6 +2,7 @@
  - [Game Documentation](game documentation)
 <h2>Prototypes<h2>
  - [Inventory Prototype](inventory-prototype)
+ - [Player Bars Prototype](player-bars)
  - [Cooking Prototype](cooking-prototype)
  - [Movement Prototype](movement-prototype)
  - [Fishing Prototype](fishing-prototype)
