@@ -10,11 +10,11 @@ The Inventory Prototype is a core mechanic of Seasons, as almost every other pro
   - Moving: A player can move items around in the inventory by left clicking the item, and moving the mouse around. The item can be moved to other UI's like the Crafting UI, Destroy UI, or Cooking UI.
   - Used: An item can be used by right-clicking the item.
   - Stacking: If 2 items are stackable, the player can select the item in the inventory, and drop it on the other item of the same type, creating a stack of the item.
- - Currently to toggle the backpack UI, the B key needs to be pressed.
+ - Currently to toggle the backpack UI, the B key needs to be pressed. To add an item to the backpack, walk up to an item and press E.
 
 <h2>Who worked on it</h2>
 The inventory prototype was developed by Max, and Josh helped with moving the items creating a stack.
 <h2>How long the prototype took to create</h2>
 The core inventory mechanics (storing items) took 2-3 days to create, and about a week in total to get everything functioning correctly.
-We realized we could reuse the slot mechanic, and ended up applying it to the other UI's.
-We questioned whether we should be able to split the stack.
+<h2>Decisions/Questions that arose from this prototype</h2>
+We realized we could reuse the slot mechanic, and ended up applying it to the other UI's. Having multiple UI's displayed around the screen will be messy, so after creating these prototypes we decided it'd be easier to merge the Inventory/Crafting/Destroy UI into a singular, easy to use UI. 
