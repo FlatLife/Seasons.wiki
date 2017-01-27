@@ -2,8 +2,10 @@
 <h2>Details</h2>
 Who worked on this prototype? 
 - Gavin Trebilcock
+
 How long did this prototype take? 
 - Majority of the week when time was available
+
 What new questions arose from this prototype? 
 - Questions related to more specifics regrading values that would be assigned to features in the game. But nothing is set in stone due to this being finalized in the balancing stage of our game.
  
