@@ -1,4 +1,9 @@
 <h1>Economy Prototype</h1>
+<h2>Details</h2>
+Who worked on this prototype - Gavin Trebilcock
+How long did this prototype take - Majority of the week when time was available
+What new questions arose from this prototype - Questions related to more specifics regrading values that would be assigned to features in the game. But <t><t><t>nothing is set in stone due to this being finalized in the balancing stage of our game.
+ 
 This prototype was done on paper because to have a running prototype of this working would have to have all other prototypes running to get it to work. We have done rough estimations for what we expect to happen but will be fine tuned when it comes to the balancing stage of our project's build. This is somewhat of a theory layout of what we expect to happen in the first few days played in our game. We want the player to have two states in the game, imperfect and perfect.
 
 <h1>Imperfect</h1>
@@ -96,3 +101,5 @@ So by end of the fifth day they will have acquired...
 The player is now pretty well at a 'perfect' state
 
 If they do not catch any more fish or harvest anymore crops they will be able to last for 5 days, assuming they will still purify water in the day. They will still be able to catch fish but it will take a lot longer. After those 5 days it will be summer again, however they will have no eatable food left (if they did not harvest/catch anything) and will be back to an 'imperfect' state.
+
+Like I said at the start of this document, we want the player to start of with nothing, work their way up to being comfortable and then have the harshness of winter put them back to square one again creating this every changing level of risk and fun. 
