@@ -8,6 +8,7 @@ This is the state that the player will start off with. With no food to start coo
 When the player has large enough levels of food and water to last them the whole day without bringing their stocks to zero, this is when they will have reach a perfect state. 
 
 <h1>The Theory</h1>
+NOTE: You do not need to read all of these, if you would like to skip most of it and still get the idea, skip to the section where it outlined what they can achieve just before winter starts
 <h3>Constants</h3>
 - A day is 5 minutes long
 - Each day is worth 10 points of hunger and 10 points of thirst(minus 1 every 30 seconds)
