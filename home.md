@@ -1,6 +1,6 @@
 <h1>Contents</h1>
  - [Game Documentation](game documentation)
- - [presentation](final presentation)
+ - [Presentation](final presentation)
 <h2>Prototypes<h2>
  - [Inventory Prototype](inventory-prototype)
  - [Player Bars Prototype](player-bars)
