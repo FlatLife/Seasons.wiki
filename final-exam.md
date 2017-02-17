@@ -12,7 +12,6 @@ Talk about how we didn’t want to create the generic 2D puzzle platformer that 
 Something that previous COSC360 games didn’t play with was economy based gameplay.
 
 <h1>Team Make-Up/Tools Used:</h1>
-<hr>
 Josh - Artist
 We all focused on specific prototypes at the beginning of development and as the build went on flowed more freely between roles and helped each other out on problems.
 We felt that working together as a team on all aspects allowed us to bring each of our skills together to resolve problems faster.
