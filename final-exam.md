@@ -1,13 +1,11 @@
 <h1>Main Points about Project for Essay.</h1>
 
 <h1>Introductions:</h1>
-<hr>
 Basic summary/Core concept of our game and what it consists of. Brief description of what features are in the game.
 Main goal is to try and survive as long as you can. 
 Stat bars are effects throughout the game and the player needs to manage these so that they don’t deplete completely.
 
 <h1>Whats different about our game:</h1>
-<hr>
 Talk about how we didn’t want to create the generic 2D puzzle platformer that are usually made. So we decided to think a little more outside the box and create and 2.5D survival game.
 Something that previous COSC360 games didn’t play with was economy based gameplay.
 
