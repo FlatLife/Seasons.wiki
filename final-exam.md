@@ -25,7 +25,6 @@ Using Unity with no plugins to develop our game
 
 - Because we all knew each other from high school communication was easy and fluid between each other. Having a group chat on Facebook made communication easy at anytime of the day. Because it was informal it was easy for everyone to express their opinions and ideas with each other.
 
-<hr>
 <h1>What went wrong:</h1>
 - If we were to start again we would have learnt to use the in-built Unity animation suite to build our animations rather than using Photoshop to create them. Because of this it too a long amount of time to create our animations.
 
