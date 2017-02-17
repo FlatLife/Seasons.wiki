@@ -1,4 +1,4 @@
-<h1>Main Points about Project for Essay.</h1>
+<h1>Main Points about Project for Essay</h1>
 
 <h1>Introductions:</h1>
 Basic summary/Core concept of our game and what it consists of. Brief description of what features are in the game.
